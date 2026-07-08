@@ -1,0 +1,8 @@
+phonenumbers>=8.13.0
+folium>=0.17.0
+opencage>=2.2.0
+geopy>=2.4.0
+requests>=2.32.0
+pandas>=2.2.0
+rich>=13.7.0
+python-dotenv>=1.0.0
